@@ -1,0 +1,93 @@
+:root{
+  --verde-oscuro: #006633;
+  --card: rgba(255,255,255,0.10);
+  --error: #ffb3b3;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  margin: 0;
+}
+
+.topbar{
+  text-align: center;
+  padding: 26px 16px;
+  background: var(--verde-oscuro);
+}
+
+.topbar h1{
+  margin: 0;
+  font-size: 40px;
+}
+
+.topbar .sub{
+  margin: 10px 0 0;
+  font-size: 18px;
+  opacity: .95;
+}
+
+.container{
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 18px 20px;
+  display: grid;
+  gap: 18px;
+}
+
+.card{
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+label{
+  display:block;
+  margin: 10px 0 6px;
+}
+
+input{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button{
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #00c6ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+button:hover{
+  background: #0072ff;
+  color: white;
+}
+
+.error{
+  margin-top: 10px;
+  color: var(--error);
+  min-height: 18px;
+}
+
+pre{
+  background: rgba(0,0,0,0.40);
+  padding: 10px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+#resultado{
+  line-height: 1.55;
+}

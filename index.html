@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Direcciones IP</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Calculadora de Direcciones IP</h1>
+    <p class="sub">
+      Eduardo Ruiz Salazar  Redes de computadoras  5 cuatrimestre de TICs
+    </p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <label for="ip">Dirección IP:</label>
+      <input id="ip" type="text" placeholder="192.168.1.10" autocomplete="off" />
+
+      <label for="mask">Máscara de subred:</label>
+      <input id="mask" type="text" placeholder="255.255.255.0" autocomplete="off" />
+
+      <button id="calcular" type="button">Calcular</button>
+      <div id="error" class="error"></div>
+    </section>
+
+    <section class="card">
+      <h2>Resultados</h2>
+      <div id="resultado"></div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
